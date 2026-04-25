@@ -1,0 +1,98 @@
+# -------------------------------
+# Python general
+# -------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# -------------------------------
+# Virtual environments
+# -------------------------------
+venv/
+env/
+ENV/
+.venv/
+
+# -------------------------------
+# Distribution / packaging
+# -------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# -------------------------------
+# Logs & temp files
+# -------------------------------
+*.log
+*.tmp
+*.swp
+*.bak
+
+# -------------------------------
+# Jupyter Notebook
+# -------------------------------
+.ipynb_checkpoints/
+
+# -------------------------------
+# Environment variables
+# -------------------------------
+.env
+.env.*
+
+# -------------------------------
+# IDE / Editor files
+# -------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# -------------------------------
+# OS files
+# -------------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------------
+# CV / ML specific
+# -------------------------------
+# Trained models
+*.h5
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+
+# Dataset folders (if large)
+data/
+datasets/
+
+# Output files (images/videos)
+outputs/
+results/
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.png
+
+# OpenCV temp files
+*.xml
+*.yml
+
+# -------------------------------
+# Cache / profiling
+# -------------------------------
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# -------------------------------
+# Coverage reports
+# -------------------------------
+htmlcov/
+.coverage
+coverage.xml
