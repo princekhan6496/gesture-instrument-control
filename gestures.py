@@ -27,7 +27,7 @@ class GestureInterpreter:
     def interpret(self, hands):
         controls = {
             "freq": 440.0,
-            "amp": 0.0,
+            "amp": 1.0,
             "play": False,
             "pan": 0.5,
             "feature": "pad",
