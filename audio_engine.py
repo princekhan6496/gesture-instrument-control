@@ -68,8 +68,7 @@ class AudioEngine:
 
         for note in self.active_notes:
             data = self.samples[note["instrument"]]
-
-            # FIX: remove pitch-based rate changes (causes double-speed artifacts)
+            
             rate = note["freq"] / 440.0 * 0.5
 
             positions = note["pos"] + rate * np.arange(frames)
